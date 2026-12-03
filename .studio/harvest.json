@@ -1,0 +1,6 @@
+{
+  "enabled": true,
+  "ownership": "client",
+  "reuse": "ask",
+  "restrictedPaths": ["public", "assets", "src/assets", "src/content.ts", "src/image-sizes.json", "src/App.tsx", "docs", "README.md", "ASSETS.md", "index.html", "data", "content", "branding", "logos", "photos", "menus", "bookings", "customers", "uploads", "exports", "backups", "credentials", "private"]
+}
